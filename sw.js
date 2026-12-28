@@ -6,7 +6,7 @@
 */
 'use strict';
 
-const CACHE = 'mosaico-9b661d89028f';
+const CACHE = 'mosaico-29474abb2941';
 const PAGE = new URL('./', self.location.href).href;
 const EXTRAS = ['manifest.webmanifest', 'favicon.svg', 'favicon-32.png', 'apple-touch-icon.png',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'].map(name => new URL(name, PAGE).href);
